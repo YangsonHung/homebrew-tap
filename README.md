@@ -1,5 +1,15 @@
 # Homebrew Tap
 
+## Link Skills
+
+```bash
+brew install --cask yangsonhung/tap/link-skills
+```
+
+Link Skills manages local AI coding skills on macOS 14 or later. See its [installation instructions](https://github.com/YangsonHung/link-skills#installation) for manual downloads and macOS troubleshooting.
+
+## EnvDesk
+
 Install [EnvDesk](https://github.com/YangsonHung/envdesk) on macOS:
 
 ```bash
