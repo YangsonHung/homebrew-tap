@@ -1,5 +1,13 @@
 # Homebrew Tap
 
+## Bushlark
+
+```bash
+brew install --cask yangsonhung/tap/bushlark
+```
+
+Bushlark is a desktop Git client for Apple silicon Macs running macOS 13.3 or later. The cask downloads the DMG from GitHub Releases and verifies its SHA-256 checksum. [Installation instructions](https://github.com/YangsonHung/bushlark#installation)
+
 ## Link Skills
 
 ```bash
