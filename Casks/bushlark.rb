@@ -1,6 +1,6 @@
 cask "bushlark" do
-  version "0.1.0"
-  sha256 "91a227c3226a384b9c9988bcb296ca8b4f9262da5df14efea223f0a8d88bf022"
+  version "0.2.0"
+  sha256 "99c621b71be3b8017740cba034d2c0d66a03e87265c054fe488a524e44938593"
 
   url "https://github.com/YangsonHung/bushlark/releases/download/v#{version}/Bushlark_#{version}_aarch64.dmg"
   name "Bushlark"
