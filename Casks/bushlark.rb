@@ -1,6 +1,6 @@
 cask "bushlark" do
-  version "0.6.0"
-  sha256 "03e7e3d3ece1dca0711665022b7deb56e9f0c68717fb1dcbadbb0efcdc8cf4bc"
+  version "0.7.0"
+  sha256 "7537ef4e3b955f50d4462a8edde95c00a2e64addc08abbcbb05a30409b129d50"
 
   url "https://github.com/YangsonHung/bushlark/releases/download/v#{version}/Bushlark_#{version}_aarch64.dmg"
   name "Bushlark"
@@ -14,7 +14,7 @@ cask "bushlark" do
 
   caveats <<~EOS
     Bushlark requires macOS 13.3 or later and uses ad hoc signing.
-    For macOS installation troubleshooting, see
-      https://github.com/YangsonHung/bushlark#macos-says-the-app-is-damaged
+    For installation instructions, see
+      https://github.com/YangsonHung/bushlark#installation
   EOS
 end
